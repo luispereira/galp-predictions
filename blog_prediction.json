@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "precocombustiveis.pt",
   "url": "https://precocombustiveis.pt/proxima-semana/",
-  "fetchedAtUtc": "2026-11-30T21:29:55Z",
-  "weekRange": "30 de novembro a 6 de dezembro",
-  "dieselChangeLitre": -0.085,
-  "gasolineChangeLitre": -0.05
+  "fetchedAtUtc": "2026-12-04T17:00:37Z",
+  "weekRange": "7 a 13 de dezembro",
+  "dieselChangeLitre": 0.015,
+  "gasolineChangeLitre": 0.04
 }

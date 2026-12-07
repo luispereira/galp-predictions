@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-04T17:00:37Z",
+  "generatedAtUtc": "2026-12-07T21:57:30Z",
   "weeks": [
     {
       "weekRange": "29 de junho a 5 de julho",
@@ -259,7 +259,14 @@
       "validFromUtc": "2026-12-07T00:00:00Z",
       "gasolineChangeLitre": -0.01,
       "dieselChangeLitre": -0.02,
-      "confidence": "medium"
+      "confidence": "medium",
+      "actualGasolineChangeLitre": 0.02,
+      "actualDieselChangeLitre": -0.01,
+      "actualGasolineSincePriorFriChangeLitre": 0.16,
+      "actualDieselSincePriorFriChangeLitre": 0.15,
+      "actualBaselinePriorMonDate": "2026-11-30",
+      "actualBaselinePriorFriDate": "2026-12-04",
+      "actualBaselineCurrentMonDate": "2026-12-07"
     }
   ]
 }

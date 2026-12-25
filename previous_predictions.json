@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-21T17:58:07Z",
+  "generatedAtUtc": "2026-12-25T15:44:26Z",
   "weeks": [
     {
       "weekRange": "29 de junho a 5 de julho",
@@ -281,6 +281,13 @@
       "actualBaselinePriorMonDate": "2026-12-18",
       "actualBaselinePriorFriDate": "2026-12-18",
       "actualBaselineCurrentMonDate": "2026-12-21"
+    },
+    {
+      "weekRange": "28 de dezembro a 3 de janeiro",
+      "validFromUtc": "2026-12-28T00:00:00Z",
+      "gasolineChangeLitre": -0.0,
+      "dieselChangeLitre": -0.0,
+      "confidence": "low"
     }
   ]
 }
